@@ -16,10 +16,10 @@ def lambda_handler(event, context):
             },
             {
                 'Name': 'instance-state-name',
-                'Values': ['stopped']
+                'Values': ['staert']
             }
         ]
-    )
+    
     
     instances_to_start = []
     
