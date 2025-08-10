@@ -5,7 +5,7 @@ def lambda_handler(event, context):
     
     # Get all instances with required tags
     response = ec2.describe_instances(
-        Filters=[
+        Filt
             {
                 'Name': 'tag:Environment',
                 'Values': ['Development']
